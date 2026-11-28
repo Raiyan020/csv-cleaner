@@ -1,0 +1,9 @@
+Name,Email,Phone,Signup Date,Amount
+  john smith ,JOHN.SMITH@Example.com,(555) 123-4567,2026-01-05,$120.50
+Mary JONES,mary.jones@example.com,555.987.6543,01/07/2026,"$1,200.00"
+,,,,
+john smith,john.smith@example.com,5551234567,2026-01-05,120.5
+ALI khan,ali.khan@example.com,555 222 3333,Jan 9 2026,$75
+sara LEE,sara.lee@example,555-444-5555,2026/01/10,$99.99
+Mary Jones,mary.jones@example.com,555-987-6543,01/07/2026,$1200
+tom brown,tom.brown@example.com,,2026-01-12,N/A
